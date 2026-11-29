@@ -46,6 +46,7 @@ GOOGLE_API_KEY=your_gemini_api_key_here
 
 ## Run
 
+ jnkdkldj
 ```bash
 streamlit run app.py
 ```
